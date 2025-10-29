@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>O Autor - O Pequeno Príncipe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #0d1b3d 0%, #090b24 100%);
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      opacity: 0.2;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header {
+      background: linear-gradient(90deg, #263ca3, #1b2a78);
+      color: #ffdf6c;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      color: #fff5b7;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      backdrop-filter: blur(4px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #ffdf6c;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease, text-shadow 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff5b7;
+      text-shadow: 0 0 10px #ffdf6c;
+    }
+
+    main {
+      flex: 1;
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    main h2 {
+      color: #ffdf6c;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 8px rgba(255, 223, 108, 0.6);
+    }
+
+    main p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: #f0f0f0;
+      margin-bottom: 25px;
+      text-align: justify;
+    }
+
+    img {
+      max-width: 250px;
+      margin: 25px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 223, 108, 0.5);
+      border: 2px solid #ffdf6c;
+    }
+
+    footer {
+      background-color: #1a1d49;
+      color: #ffeb99;
+      text-align: center;
+      padding: 18px 10px;
+      font-size: 0.95rem;
+      margin-top: auto;
+      border-top: 2px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      main h2 {
+        font-size: 1.6rem;
+      }
+      main p {
+        font-size: 1rem;
+      }
+      img {
+        max-width: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Antoine de Saint-Exupéry</h1>
+    <p>O criador de uma das obras mais amadas da literatura mundial</p>
+  </header>
+
+  <nav>
+    <a href="pequeno.html">Sobre</a>
+    <a href="personagens.html">Personagens</a>
+    <a href="mensagens.html">Mensagem</a>
+    <a href="autor.html">Autor</a>
+  </nav>
+
+  <main>
+    <h2>Quem foi Antoine de Saint-Exupéry</h2>
+    <p>
+      Antoine de Saint-Exupéry nasceu em 29 de junho de 1900, na cidade de Lyon, na França.  
+      Foi escritor, ilustrador e aviador, conhecido não apenas por suas obras literárias, mas também por suas experiências como piloto, que influenciaram profundamente sua visão de mundo.  
+      Durante sua carreira na aviação, sobrevoou desertos, mares e regiões remotas — vivências que inspiraram muitas de suas histórias, repletas de reflexões sobre a solidão, a humanidade e o sentido da vida.
+    </p>
+
+    <img src="antoine-de-saint-exupery-french-author-and-aviator-wha-was-a-captain-in-the-french-army.webp" alt="Antoine de Saint-Exupéry" />
+
+    <h2>Como surgiu a ideia de “O Pequeno Príncipe”</h2>
+    <p>
+      A ideia de <em>O Pequeno Príncipe</em> nasceu enquanto Saint-Exupéry vivia exilado nos Estados Unidos, durante a Segunda Guerra Mundial.  
+      Longe de sua terra natal e abalado pelos conflitos que destruíam a Europa, ele começou a refletir sobre a perda dos valores humanos, a inocência e o sentido do amor em um mundo dominado pela guerra.
+    </p>
+    <p>
+      O livro foi escrito entre 1942 e 1943, enquanto o autor trabalhava também como ilustrador — os desenhos originais do Pequeno Príncipe, da Rosa e do Carneiro são todos de sua autoria.  
+      A história surgiu de um desejo pessoal: o de lembrar às pessoas que o essencial não pode ser visto com os olhos, mas apenas sentido com o coração.
+    </p>
+
+    <h2>As intenções do autor</h2>
+    <p>
+      Saint-Exupéry não queria apenas contar uma história infantil. Seu objetivo era transmitir uma mensagem filosófica e emocional sobre o ser humano.  
+      O Pequeno Príncipe é uma alegoria sobre a pureza e a sabedoria das crianças, em contraste com o olhar endurecido e racional dos adultos.
+    </p>
+    <p>
+      O autor acreditava que o amor, a amizade e a empatia são os verdadeiros motores da vida — e que, ao crescer, as pessoas tendem a se afastar dessas verdades simples.  
+      Sua intenção era despertar, em cada leitor, a lembrança da criança interior e o desejo de enxergar o mundo com mais sensibilidade.
+    </p>
+
+    <h2>O legado</h2>
+    <p>
+      Desde sua publicação em 1943, <em>O Pequeno Príncipe</em> se tornou uma das obras mais traduzidas e vendidas da história, com versões em mais de 400 idiomas e dialetos.  
+      O livro ultrapassou gerações e fronteiras, inspirando filmes, peças de teatro, músicas e até obras filosóficas.
+    </p>
+    <p>
+      Saint-Exupéry desapareceu em 1944, durante uma missão de reconhecimento aéreo na Segunda Guerra Mundial.  
+      Seu corpo nunca foi encontrado, mas sua obra continua viva — uma prova de que as palavras podem voar mais alto que qualquer avião.
+    </p>
+  </main>
+
+</body>
+</html>

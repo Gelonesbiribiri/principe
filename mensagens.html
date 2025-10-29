@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mensagens - O Pequeno Príncipe</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #0d1b3d 0%, #090b24 100%);
+      color: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      opacity: 0.2;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header {
+      background: linear-gradient(90deg, #263ca3, #1b2a78);
+      color: #ffdf6c;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #fff5b7;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      backdrop-filter: blur(4px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #ffdf6c;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease, text-shadow 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff5b7;
+      text-shadow: 0 0 10px #ffdf6c;
+    }
+
+    main {
+      flex: 1;
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #ffdf6c;
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      text-shadow: 0 0 8px rgba(255, 223, 108, 0.6);
+    }
+
+    .mensagem {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 25px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 10px rgba(255, 223, 108, 0.2);
+      color: #f0f0f0;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      position: relative;
+      font-style: italic;
+      border-left: 5px solid #ffdf6c;
+    }
+
+    .autor {
+      margin-top: 15px;
+      text-align: right;
+      font-weight: 600;
+      color: #ffdf6c;
+      font-style: normal;
+      font-size: 1rem;
+    }
+
+    .significado {
+      margin-top: 12px;
+      font-style: normal;
+      font-size: 1rem;
+      color: #ffeaa7;
+      border-left: 3px solid rgba(255, 223, 108, 0.4);
+      padding-left: 10px;
+      opacity: 0.9;
+    }
+
+    footer {
+      background-color: #1a1d49;
+      color: #ffeb99;
+      text-align: center;
+      padding: 18px 10px;
+      font-size: 0.95rem;
+      margin-top: auto;
+      border-top: 2px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        padding: 40px 15px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mensagens do Pequeno Príncipe</h1>
+    <p>Reflexões eternas sobre a vida, o amor e a essência humana </p>
+  </header>
+
+  <nav>
+    <a href="pequeno.html">Sobre</a>
+    <a href="personagens.html">Personagens</a>
+    <a href="mensagens.html">Mensagem</a>
+    <a href="autor.html">Autor</a>
+  </nav>
+
+  <main>
+    <h2>Frases e Lições que Tocam o Coração</h2>
+
+    <div class="mensagem">
+      “O essencial é invisível aos olhos.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">As coisas mais importantes da vida — o amor, a amizade, a bondade — não podem ser vistas, apenas sentidas com o coração.</div>
+    </div>
+
+    <div class="mensagem">
+      “Tu te tornas eternamente responsável por aquilo que cativas.”
+      <div class="autor">— O Raposo</div>
+      <div class="significado">Quando criamos laços com alguém, assumimos o dever de cuidar, respeitar e valorizar essa relação. A afeição traz responsabilidade.</div>
+    </div>
+
+    <div class="mensagem">
+      “Só se vê bem com o coração. O que é essencial é invisível aos olhos.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">O olhar verdadeiro não vem dos olhos, mas da alma. As aparências enganam; o amor e a compreensão revelam o que é real.</div>
+    </div>
+
+    <div class="mensagem">
+      “É o tempo que você perdeu com sua rosa que faz sua rosa tão importante.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">O valor de algo nasce do carinho e da dedicação que colocamos nele. O amor se constrói com o tempo e com cuidado.</div>
+    </div>
+
+    <div class="mensagem">
+      “As pessoas grandes são assim mesmo: gostam de números.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">Muitas vezes, os adultos se prendem à lógica e aos resultados, esquecendo a simplicidade e a imaginação que dão sentido à vida.</div>
+    </div>
+
+    <div class="mensagem">
+      “Foi o tempo que dedicaram à sua rosa que a tornou tão importante.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">Aquilo em que colocamos amor, paciência e atenção se torna único. O valor está no afeto e não na aparência.</div>
+    </div>
+
+    <div class="mensagem">
+      “Só os olhos podem ser enganados, o coração jamais.”
+      <div class="autor">— O Pequeno Príncipe</div>
+      <div class="significado">As emoções e a intuição nos mostram verdades que a razão, sozinha, não consegue enxergar. O coração sente o que é real.</div>
+    </div>
+
+    <div class="mensagem">
+      “A verdadeira amizade resiste ao tempo, à distância e ao silêncio.”
+      <div class="autor">— Autor Desconhecido</div>
+      <div class="significado">Amigos de verdade permanecem presentes mesmo quando não estão por perto. O vínculo é mais forte que a ausência.</div>
+    </div>
+
+  </main>
+
+
+</body>
+</html>
